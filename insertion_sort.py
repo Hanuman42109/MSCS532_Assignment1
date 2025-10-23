@@ -10,3 +10,8 @@ def insertion_sort_desc(arr):
             j -= 1
         arr[j + 1] = key
     return arr
+
+if __name__ == "__main__":
+    arr = [12, 4, 56, 17, 8, 99, 5]
+    print("Original array:", arr)
+    print("Sorted array (decreasing order):", insertion_sort_desc(arr))
